@@ -47,3 +47,12 @@ test-documents/
 
 # Documentation (internal briefs and notes)
 documentation/
+
+# Generated logs and TypeScript cache
+*.log
+*.tsbuildinfo
+
+# Local environment variants (keep safe templates)
+.env.*
+!.env.example
+!.env.local.example
